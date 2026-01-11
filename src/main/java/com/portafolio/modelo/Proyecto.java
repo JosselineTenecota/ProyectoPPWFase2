@@ -3,6 +3,7 @@ package com.portafolio.modelo;
 import jakarta.persistence.*;
 import java.io.Serializable;
 
+//Todo lo relacionado a proyectos del programador
 @Entity
 @Table(name = "PROYECTOS")
 public class Proyecto implements Serializable {
